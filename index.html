@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weatherly</title>
+    <link rel="shortcut icon" href="images/iconPage.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.min.css">
+</head>
+
+<body>
+
+    <nav class="navbar  navbar-expand-lg mainBgColor ">
+        <div class="container-md text-white my-4 py-2">
+            <div class="navbar-brand  d-flex column-gap-3">
+                <div class="w-25 ">
+                    <img src="images/logo@2x.png" class="w-100 fa-bounce" alt="">
+                </div>
+                <div>
+                    <span class="fw-bold ">Weatherly</span>
+                    <p class="text-white-50 pt-1">Rain or shine, your sky buddy</p>
+                </div>
+            </div>
+            <button class="navbar-toggler fs-6" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span><i class="fa-solid fa-bars"></i></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav text-center mediumBgColor rounded-3 shadow   mt-5  mb-2  my-lg-0 ms-lg-auto column-gap-lg-5">
+                    <li class="nav-item py-2">
+                        <a class="nav-link active" aria-current="page" href="#Home">Home</a>
+                    </li>
+                    <li class="nav-item py-2 border-top border-1 border-secondary border-opacity-50">
+                        <a class="nav-link " href="#News">News</a>
+                    </li>
+                    <li class="nav-item py-2 border-top border-1 border-secondary border-opacity-50">
+                        <a class="nav-link" href="#LiveCameras">Live cameras</a>
+                    </li>
+                    <li class="nav-item py-2 border-top border-1 border-secondary border-opacity-50">
+                        <a class="nav-link" href="#Photos">Photos</a>
+                    </li>
+                    <li class="nav-item py-2 border-top border-1 border-secondary border-opacity-50">
+                        <a class="nav-link" href="#Contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="Home" class="mainBgColor">
+            <div class="container-md ">
+
+                <div class="py-5  position-relative">
+                    <input type="text" id="searchInput" class="form-control shadow border-0 rounded-pill " placeholder="Find your location...">
+                    <button id="searchBtn" class="position-absolute top-50 end-0 translate-middle-y me-2   btn btn-info rounded-pill text-white px-5 py-2">Find</button>
+                </div>
+
+                <div id="alertMsg"></div>
+
+                <div id="weatherContent" class="py-5  ">
+                    <div id="weatherContentRow" class="row align-items-stretch gx-0 ">
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="mediumBgColor py-4 ">
+        <div class="container-md">
+            <div class="row justify-content-between">
+                <div class=" col-12 col-lg-8">
+                    <div class=" my-4  position-relative">
+                        <input type="email" id="emailInput" class="form-control shadow border-0 rounded-pill " placeholder="Enter your email to subscribe...">
+                        <button class="position-absolute top-50 end-0 translate-middle-y me-2   btn btn-info rounded-pill text-white px-5 py-2">Subscribe</button>
+                    </div>
+                </div>
+                <div class=" col-6 col-lg-3 mt-4">
+                    <div class=" icons ">
+                        <a href="https://facebook.com/" target="_blank" class=" mainBgColor text-info  rounded-circle p-2"> <i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://github.com/" target="_blank" class=" mainBgColor text-info  rounded-circle p-2"> <i class="fa-brands fa-github"></i></a>
+                        <a href="https://pinterest.com/" target="_blank" class=" mainBgColor text-info  rounded-circle p-2"> <i class="fa-brands fa-pinterest"></i></a>
+                        <a href="https://twitter.com/" target="_blank" class=" mainBgColor text-info  rounded-circle p-2"> <i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="col-12 mt-3">
+                    <p class="text-white-50"> Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <div id="loader" class="  position-fixed top-0 bottom-0 start-0 end-0 d-none align-items-center">
+        <div class="sk-circle ">
+            <div class="sk-circle1 sk-child"></div>
+            <div class="sk-circle2 sk-child"></div>
+            <div class="sk-circle3 sk-child"></div>
+            <div class="sk-circle4 sk-child"></div>
+            <div class="sk-circle5 sk-child"></div>
+            <div class="sk-circle6 sk-child"></div>
+            <div class="sk-circle7 sk-child"></div>
+            <div class="sk-circle8 sk-child"></div>
+            <div class="sk-circle9 sk-child"></div>
+            <div class="sk-circle10 sk-child"></div>
+            <div class="sk-circle11 sk-child"></div>
+            <div class="sk-circle12 sk-child"></div>
+        </div>
+    </div>
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
